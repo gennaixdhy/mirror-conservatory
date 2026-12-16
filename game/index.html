@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mirror Conservatory — Spot the Difference</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+      <path d="M6 42 V24 a18 18 0 0 1 36 0 V42" fill="none" stroke="#ffd98a" stroke-width="3"/>
+      <path d="M24 6 V42 M10 18 H38 M14 42 V20 a10 10 0 0 1 20 0 V42" fill="none" stroke="#8fe3c0" stroke-width="2.4"/>
+      <circle cx="24" cy="30" r="4" fill="#ff8fab"/>
+    </svg>
+    <div>
+      <h1>Mirror Conservatory</h1>
+      <p>Three twin halls. Eight quiet changes hiding in each.</p>
+    </div>
+  </div>
+  <div class="hud" role="status" aria-label="Game status">
+    <div class="hud-box"><span>Remaining</span><strong id="remaining">8</strong></div>
+    <div class="hud-box"><span>Found</span><strong id="found-count">0 / 8</strong></div>
+    <div class="hud-box"><span>Time</span><strong id="clock">3:00</strong></div>
+    <div class="hud-box"><span>Score</span><strong id="score">0</strong></div>
+    <div class="hud-box combo"><span>Combo</span><strong id="combo">×1</strong></div>
+  </div>
+</header>
+
+<nav class="scene-tabs" id="scene-tabs" aria-label="Scenes"></nav>
+
+<main>
+  <section class="stage" id="stage">
+    <figure class="panel-wrap">
+      <figcaption><span class="tag original-tag">Original</span><span id="scene-name-left"></span></figcaption>
+      <div class="panel" id="panel-left" tabindex="0" aria-label="Original picture. Use arrow keys and Enter, or click."></div>
+    </figure>
+    <div class="divider" aria-hidden="true"><span>⇋</span></div>
+    <figure class="panel-wrap">
+      <figcaption><span class="tag twin-tag">Twin</span><span id="scene-name-right"></span></figcaption>
+      <div class="panel" id="panel-right" tabindex="0" aria-label="Twin picture. Use arrow keys and Enter, or click."></div>
+    </figure>
+    <div class="banner" id="banner" hidden>
+      <h2 id="banner-title"></h2>
+      <p id="banner-text"></p>
+      <button id="banner-button" type="button"></button>
+    </div>
+  </section>
+
+  <section class="controls">
+    <div class="pips" id="pips" aria-label="Differences found"></div>
+    <p class="message" id="message">Click either picture where the two halls disagree.</p>
+    <div class="buttons">
+      <button id="hint" type="button">Hint <span id="hints-left">(3)</span></button>
+      <button id="restart" type="button">Restart scene</button>
+      <button id="sound" type="button" aria-pressed="true">Sound on</button>
+    </div>
+  </section>
+
+  <footer class="howto">
+    <span><b>Mouse</b> click a difference in either panel</span>
+    <span><b>Keyboard</b> arrows move the lens, Enter marks, H hints</span>
+    <span><b>Wrong guess</b> −5 seconds and the combo cools</span>
+    <span><b>Fast finds</b> keep the combo bell climbing</span>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
